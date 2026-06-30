@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR4k0386/v1
+canonical_location: https://kanripo.org/bkk/KR4k0386/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 姚和都後秦記一卷
+  identifiers:
+    krp: KR4k0386
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0386.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0386_001.yaml, hash: 'sha256:3132695c7a5e125a076ef1a92fc19085cc95898106167ec3c75ecb4cd3c265a2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0386_001.markers.yaml, hash: 'sha256:89c8de38b9c72a3203c955265490a3dda51957dff019ea652fda771add4c08c7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0386_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 698
+  label: 姚和都後秦記
+  type: section
+  level: 1
+hash: sha256:9c630969f95c07b0851e695ca0348333b155c0b1c21f7d198b72129a56a071c6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
