@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4k0386/v1
 canonical_location: https://kanripo.org/bkk/KR4k0386/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 姚和都後秦記一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0386_001.yaml, hash: 'sha256:c804a283278c955b3c151d436059456c219f1a0cf248b4da2f9dcb5065551556'}
+  - {seq: 1, filename: KR4k0386_001.yaml, hash: 'sha256:93fd20a94e487c084829613bccb2bd42c1c1c52bbd50de9d28c4ef7338460fa7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0386_001.markers.yaml, hash: 'sha256:4b5942a22e71e57a74d10740d9cb78beccd06559eb5a3ebc5f01183d2d4c56b5'}
+  - {seq: 1, role: markers, filename: assets/KR4k0386_001.markers.yaml, hash: 'sha256:678b4434459ffbc7e6690f628ae3ad509cc214013898f79965e6ed8c3caf8660'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 姚和都後秦記
   type: section
   level: 1
-hash: sha256:b280397803d0d7f0ff36038cc05da129f5fd1b54a28c48c2f1eb8469e9ed98eb
+hash: sha256:9bfea4a3064a0081f7ea2e670733f441061523f38e1a766d15e51f10dc923e52
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
